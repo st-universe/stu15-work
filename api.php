@@ -4,7 +4,7 @@ $entity = isset($_GET['entity']) ? $_GET['entity'] : null;
 
 $entities = [
     'colony' => 'Colony',
-    'colony-surface-fields' => 'ColonySurfaceField',
+    'colony-surface-field' => 'ColonySurfaceField',
     'colony-type' => 'ColonyType',
     'commodity' => 'Commodity',
     'map-field' => 'MapField',
@@ -52,7 +52,7 @@ try {
     // All cases must set $items and $total
     switch ($entity) {
         case 'colony':
-        case 'colony-surface-fields':
+        case 'colony-surface-field':
         case 'colony-type':
         case 'commodity':
         case 'map-field':
